@@ -1,0 +1,7 @@
+- **Provisional data.** NC 2024 fentanyl-positive death counts are provisional [7], and the 2025 and 2026 news figures can be revised.
+- **No AANHPI-specific Wake data.** We did not find published Wake County substance-use or peer-norm data specific to AANHPI youth. Use [Module 6](module-6.html) to help build that evidence.
+- **Programs to confirm with the organizations:** Water Eagles, NAMI Wake's Young Minds Collective, SouthLight Healthcare, El Futuro, and the NC Harm Reduction Coalition.
+- **Phone numbers and hours** in [Module 7](module-7.html) should be re-verified within a week of every session.
+- **Theory citations.** Add primary-source citations for attachment theory and self-determination theory from UCA WAVES's clinical advisors (see the note in [Module 4](module-4.html)).
+- **IFS.** Present as a reflection vocabulary, not a treatment [35][36].
+- **Cultural comparisons** in Module 4 are discussion framing, not statistics; invite participants to correct and add to them.
